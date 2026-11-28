@@ -1,0 +1,9 @@
+/docs/
+/lib/
+/bin/
+/.shards/
+*.dwarf
+.env
+/public/uploads/*
+!/public/uploads/.keep
+shard.override.yml

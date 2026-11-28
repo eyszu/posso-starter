@@ -1,0 +1,21 @@
+name: starter
+version: 0.1.0
+description: Server-API boilerplate on the Spectre microframework with PostgreSQL (no ORM)
+
+crystal: ">= 1.22.0"
+
+license: MIT
+
+targets:
+  starter:
+    main: src/starter.cr
+  migrate:
+    main: src/migrate.cr
+
+dependencies:
+  spectre:
+    github: eyszu/spectre
+    branch: main
+  pg:
+    github: will/crystal-pg
+    version: ~> 0.32.0
